@@ -1,0 +1,182 @@
+================================================================================
+                    FARMTRACE - HOW TO START THE APPLICATION
+================================================================================
+
+FOLDER LOCATION:
+C:\Users\Ridhi\Desktop\FarmTrace Project
+
+================================================================================
+                            QUICK START (EASIEST WAY)
+================================================================================
+
+1. Open folder: C:\Users\Ridhi\Desktop\FarmTrace Project
+
+2. Double-click file: START_APPLICATION.bat
+
+3. Two black windows will open (don't close them!)
+   - Window 1: Backend Server (port 5000)
+   - Window 2: Frontend Server (port 8000)
+
+4. Browser will open automatically to:
+   http://localhost:8000/index_multilingual.html
+
+5. Start using the app!
+
+================================================================================
+                          MANUAL START (ALTERNATIVE)
+================================================================================
+
+STEP 1: Start Backend Server
+-----------------------------
+1. Open Command Prompt (cmd)
+2. Type:
+   cd "C:\Users\Ridhi\Desktop\FarmTrace Project"
+   node server.js
+
+3. You should see: "Server running on port 5000"
+4. Keep this window open!
+
+
+STEP 2: Start Frontend Server
+------------------------------
+1. Open ANOTHER Command Prompt window
+2. Type:
+   cd "C:\Users\Ridhi\Desktop\FarmTrace Project\frontend\public"
+   python -m http.server 8000
+
+3. You should see: "Serving HTTP on :: port 8000..."
+4. Keep this window open too!
+
+
+STEP 3: Open in Browser
+------------------------
+1. Open Google Chrome or Microsoft Edge
+2. Type in address bar:
+   http://localhost:8000/index_multilingual.html
+
+3. Press Enter
+
+================================================================================
+                              TROUBLESHOOTING
+================================================================================
+
+PROBLEM 1: "Site can't be reached"
+-----------------------------------
+SOLUTION: Make sure both servers are running!
+- Check both command windows are still open
+- Look for "Server running on port 5000" in first window
+- Look for "Serving HTTP on port 8000" in second window
+
+
+PROBLEM 2: "Port already in use"
+---------------------------------
+SOLUTION: Close existing servers
+- Press Ctrl+C in command windows
+- Close all command windows
+- Try starting again
+
+
+PROBLEM 3: Voice not working
+-----------------------------
+SOLUTION: Check browser permissions
+- Click lock icon (🔒) in address bar
+- Allow microphone access
+- Use Google Chrome (recommended)
+
+
+PROBLEM 4: Language toggle backwards
+-------------------------------------
+SOLUTION: Fixed! Now working correctly
+- Button shows CURRENT language
+- Click to switch to other language
+
+================================================================================
+                              NEW FEATURES
+================================================================================
+
+1. AI IMAGE ANALYSIS (Farmers)
+   - Upload produce photos
+   - Get instant price estimates
+   - See quality and freshness scores
+
+2. BROWSE TRANSPORTERS (Farmers)
+   - Find transporters in your area
+   - See ratings and vehicle types
+   - Direct phone contact
+
+3. BROWSE FARMERS (Transporters)
+   - Find farmers needing transport
+   - Reduce unemployment
+   - Build your reputation
+
+4. VOICE FEATURES (All Users)
+   - Click 🎤 to speak instead of typing
+   - Click 🔊 to hear instructions
+   - Works in Hindi and English
+
+================================================================================
+                            TESTING THE APP
+================================================================================
+
+TRY THESE FEATURES:
+-------------------
+
+1. LANGUAGE TOGGLE
+   - Click language button at top
+   - Should switch between English/Hindi
+
+2. FARMER DASHBOARD
+   - Click "Farmer" button
+   - Upload a produce image (any image works for demo)
+   - See AI price analysis appear
+
+3. TRANSPORTER DASHBOARD
+   - Click "Transporter" button
+   - See list of farmers needing transport
+   - Click "Contact" button
+
+4. VOICE INPUT
+   - Find any 🎤 microphone icon
+   - Click it and speak a number
+   - See text appear automatically
+
+================================================================================
+                              SUPPORT FILES
+================================================================================
+
+Read these for help:
+- README.md - Full documentation
+- USER_GUIDE.md - Step-by-step instructions
+- UPDATES_SUMMARY.md - What's new
+
+================================================================================
+                            SYSTEM REQUIREMENTS
+================================================================================
+
+REQUIRED:
+- Node.js installed
+- Python installed
+- Google Chrome or Microsoft Edge browser
+- Internet connection (for voice features)
+
+OPTIONAL:
+- MongoDB (for database features)
+- Microphone (for voice input)
+
+================================================================================
+                              IMPORTANT NOTES
+================================================================================
+
+1. Always keep BOTH command windows open while using the app
+2. Use Google Chrome for best voice support
+3. Allow microphone permissions when prompted
+4. The AI analysis is a DEMO - uses mock data
+5. In production, connect to real AI API
+
+================================================================================
+                                ENJOY!
+================================================================================
+
+For questions or issues, check USER_GUIDE.md or UPDATES_SUMMARY.md
+
+Happy farming with FarmTrace! 🌾
