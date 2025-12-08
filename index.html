@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmTrace - Agricultural Supply Chain Platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+
+        .card-description {
+            color: #666;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .main-app-card {
+            grid-column: 1 / -1;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .main-app-card .card-title,
+        .main-app-card .card-description {
+            color: white;
+        }
+
+        .features-section {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            margin-bottom: 2rem;
+        }
+
+        .features-section h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        .feature-content h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-content p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .footer p {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .header p {
+                font-size: 1rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🌾 FarmTrace</h1>
+            <p>Blockchain-Powered Agricultural Supply Chain Platform</p>
+            <p>Voice-Enabled • Multilingual • Health-Focused</p>
+        </div>
+
+        <!-- Navigation Cards -->
+        <div class="cards-grid">
+            <!-- Main Application -->
+            <a href="index_multilingual.html" class="card main-app-card">
+                <div class="card-icon">🚀</div>
+                <div class="card-title">Launch Main Application</div>
+                <div class="card-description">Access the complete FarmTrace platform with blockchain tracking, voice features, and multilingual support</div>
+            </a>
+
+            <!-- Login Page -->
+            <a href="login.html" class="card">
+                <div class="card-icon">🔐</div>
+                <div class="card-title">Login</div>
+                <div class="card-description">Existing users can login with their User ID and password. Voice input available.</div>
+            </a>
+
+            <!-- Signup Page -->
+            <a href="signup.html" class="card">
+                <div class="card-icon">📝</div>
+                <div class="card-title">Sign Up</div>
+                <div class="card-description">New user registration with auto-generated IDs. Voice-enabled for all 7 user roles.</div>
+            </a>
+
+            <!-- Health Profile -->
+            <a href="health_profile.html" class="card">
+                <div class="card-icon">🏥</div>
+                <div class="card-title">Health Profile</div>
+                <div class="card-description">Consumer health tracking for personalized produce recommendations based on conditions.</div>
+            </a>
+
+            <!-- QR Code Test -->
+            <a href="test_qr.html" class="card">
+                <div class="card-icon">📱</div>
+                <div class="card-title">QR Code Test</div>
+                <div class="card-description">Test QR code generation functionality independently with debugging console.</div>
+            </a>
+        </div>
+
+        <!-- Features Section -->
+        <div class="features-section">
+            <h2>✨ Platform Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🔗</div>
+                    <div class="feature-content">
+                        <h3>Blockchain Tracking</h3>
+                        <p>Immutable supply chain records from farm to consumer with transparent traceability</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🎤</div>
+                    <div class="feature-content">
+                        <h3>Voice Input</h3>
+                        <p>Speak instead of typing - accessible for illiterate farmers with voice guidance</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🌐</div>
+                    <div class="feature-content">
+                        <h3>Multilingual Support</h3>
+                        <p>Full Hindi and English support with Devanagari fonts and language-aware voice</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">💊</div>
+                    <div class="feature-content">
+                        <h3>Health Scoring</h3>
+                        <p>Pesticide tracking with health scores for vulnerable groups (pregnant, children, elderly)</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🚚</div>
+                    <div class="feature-content">
+                        <h3>Smart Matching</h3>
+                        <p>AI-powered farmer-transporter matching with real-time location and capacity</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">📸</div>
+                    <div class="feature-content">
+                        <h3>AI Image Analysis</h3>
+                        <p>Computer vision for crop quality assessment and verification</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🆔</div>
+                    <div class="feature-content">
+                        <h3>Auto ID Generation</h3>
+                        <p>Role-based unique identifiers (FRM-XXXX, CONS-XXXX) automatically generated</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🏥</div>
+                    <div class="feature-content">
+                        <h3>Consumer Health Profiles</h3>
+                        <p>Track health conditions, allergies, and special circumstances for safer choices</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- User Roles Info -->
+        <div class="features-section">
+            <h2>👥 Supported User Roles</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">👨‍🌾</div>
+                    <div class="feature-content">
+                        <h3>Farmer (FRM-XXXX)</h3>
+                        <p>Register produce, manage batches, track sales</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🚛</div>
+                    <div class="feature-content">
+                        <h3>Transporter (TRP-XXXX)</h3>
+                        <p>Handle logistics, record deliveries, track shipments</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🤝</div>
+                    <div class="feature-content">
+                        <h3>Middleman (MID-XXXX)</h3>
+                        <p>Facilitate transactions, manage connections</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🏛️</div>
+                    <div class="feature-content">
+                        <h3>Government (GOV-XXXX)</h3>
+                        <p>Monitor compliance, verify data, regulate</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🏪</div>
+                    <div class="feature-content">
+                        <h3>Wholesaler (WHL-XXXX)</h3>
+                        <p>Bulk purchases, distribution management</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">✅</div>
+                    <div class="feature-content">
+                        <h3>Certification (CERT-XXXX)</h3>
+                        <p>Verify organic status, quality certification</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🛒</div>
+                    <div class="feature-content">
+                        <h3>Consumer (CONS-XXXX)</h3>
+                        <p>Track produce origin, view health scores, health profiles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>🌾 FarmTrace - Empowering Transparent, Health-Focused Agriculture</p>
+            <p>Blockchain • Voice Input • Multilingual • HealthTech • Accessibility</p>
+        </div>
+    </div>
+</body>
+</html>
